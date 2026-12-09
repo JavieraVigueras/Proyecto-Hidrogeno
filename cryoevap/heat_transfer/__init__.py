@@ -1,0 +1,1 @@
+from .boiling import BoilingCurve
